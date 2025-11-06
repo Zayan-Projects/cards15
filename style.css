@@ -1,0 +1,140 @@
+* {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    justify-content: center;
+    min-height: 100vh
+}
+.card-container {
+    position: absolute;
+}
+.card {
+    background-color: rgb(0, 61, 119);
+    height: 400px;
+    width: 550px;
+    border-radius: 3%;
+}
+.icons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.white img {
+    margin-left: 20px;
+}
+.card-number {
+    position: relative;
+    left: 35px;
+    font-size: 2.0rem;
+    letter-spacing: 3px;
+    color: #e9e9e9e3;
+    bottom: 38px;
+}
+.card-info {
+    position: relative;
+    left: 35px;
+    bottom: 60px;
+    display: flex;
+    gap: 50px;
+    font-size: 0.7rem;
+    color: white;
+}
+.name {
+    position: relative;
+    bottom: 40px;
+    left: 40px;
+    font-size: 1.1rem;
+    color: aliceblue;
+}
+.master {
+    position: absolute;
+    bottom: 410px;
+    right: 30px;
+    width: 70px;
+}
+.back {
+    position: relative;
+    background-color: rgb(0, 61, 119);
+    height: 400px;
+    width: 550px;
+    border-radius: 3%;
+}
+.first {
+    font-size: 0.7rem;
+    color: aliceblue;
+}
+.black-line {
+    position: absolute;
+    background: black;
+    width: 100%;
+    height: 65px;
+}
+.logos {
+    display: flex;
+}
+.gol {
+    position: absolute;
+    bottom: 140px;
+    display: flex;
+}
+.square {
+    position: absolute;
+    bottom: 200px;
+    display: flex;
+    left: 200px;
+}
+.likh {
+    position: absolute;
+    bottom: 170px;
+    color: rgb(255, 255, 255);
+    font-size: 0.7rem;
+    left: 210px;
+    display: flex;
+}
+.li {
+    position: absolute;
+    bottom: 170px;
+    color: rgb(255, 255, 255);
+    font-size: 0.7rem;
+    left: 400px;
+    display: flex;
+}
+.text {
+    position: absolute;
+    bottom: 96px;
+    color: rgb(255, 255, 255);
+    font-size: 0.6rem;
+    left: 210px;
+    display: flex;
+}
+.second {
+    color: rgb(255, 255, 255);
+    font-size: 0.8rem;
+    left: 210px;
+    display: flex;
+    position: absolute;
+    bottom: 40px;
+}
+.ubl {
+    position: absolute;
+    bottom: 0px;
+}
+.one {
+    position: absolute;
+    left: 160px;
+    top: 390px;
+}
+.third {
+     position: absolute;
+    left: 200px;
+    top: 330px;
+}
+.forth {
+     position: absolute;
+    left: 330px;
+    top: 330px;
+}
+
+    
